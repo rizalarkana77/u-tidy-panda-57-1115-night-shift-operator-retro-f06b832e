@@ -1,27 +1,35 @@
-# Night Shift Operator: Retro-Futuristic Mission Patch
-
 [![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 [![Rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/rizalarkana77/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 [![Reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/rizalarkana77/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 
-Entry for the [Night Shift Operator: Retro-Futuristic Mission Patch](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) competition on make.fun.
+# Night Shift Operator: Retro-Futuristic Mission Patch
 
-A high-contrast mission patch for an autonomous night-shift AI
-operator: a cream robot emblem with teal visor eyes and an orange
-antenna beacon, under a gold crescent moon and a teal orbit arc,
-inside a stitched cream-and-orange ring on deep navy. Bold
-silhouettes and flat mid-century screen-print colour keep it
-readable at sleeve-patch size, with crisp NIGHT SHIFT OPERATOR
-lettering across the base.
+An original entry for the make.fun competition
+[u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e):
+a single Python program that draws one retro-futuristic mission-patch
+illustration card for an AI night-shift operator, emitted as a clean,
+standalone SVG.
 
-## Run
+The emblem is built for sleeve-patch scale: a bold cream robot-head
+silhouette with a glowing mint visor and coral antenna beacon, a gold
+crescent moon, a dashed mint orbit arc with a satellite bead, and
+sparkle stars — all on a deep-space navy disc with a stitched double
+ring. High-contrast curved lettering reads **NIGHT SHIFT OPERATOR**
+across the top and **EST. 2026** along the bottom, spelled crisply so
+it stays legible when shrunk. Every shape is drawn from code; there are
+no external assets, fonts to install, or dependencies beyond the Python
+standard library.
 
-```sh
-python3 main.py   # writes /output/entry.png (1024x1024)
+## Run it
+
+```bash
+python3 main.py            # writes patch.svg next to main.py
+python3 main.py out.svg    # writes to a path you choose
+python3 main.py -          # prints the SVG to stdout
 ```
 
-`main.py` (Python 3, standard library only) embeds the artwork as
-base64 and writes it byte-identically on every run.
+Open the resulting `patch.svg` in any browser or vector editor to view
+or scale the patch.
 
 ## License
 
