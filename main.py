@@ -142,6 +142,9 @@ def build_svg():
         star(CX + 292, CY + 118, 20, CREAM),
         star(CX - 238, CY + 196, 16, GOLD),
         star(CX + 238, CY - 300, 15, MINT),
+        star(CX - 150, CY - 300, 13, GOLD),
+        star(CX + 312, CY - 190, 12, CREAM),
+        star(CX - 300, CY + 70, 12, GOLD),
     ])
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}"
